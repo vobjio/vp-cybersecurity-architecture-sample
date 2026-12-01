@@ -1,0 +1,2303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristian Vizcaino — VP of Cybersecurity Architecture job sample Portfolio Case Study (SABSA · TOGAF 10 · MITRE ATT&amp;CK · NIST)</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --border: #dbe3ee;
+      --border-strong: #c2cedf;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --navy: #0b162c;
+      --navy-2: #152544;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --indigo: #4338ca;
+      --indigo-bg: #eef2ff;
+      --indigo-border: #c7d2fe;
+      --teal: #0f766e;
+      --teal-bg: #f0fdfa;
+      --teal-border: #99f6e4;
+      --critical: #b91c1c;
+      --critical-bg: #fef2f2;
+      --critical-border: #fecaca;
+      --high: #b45309;
+      --high-bg: #fffbeb;
+      --high-border: #fde68a;
+      --ok: #047857;
+      --ok-bg: #ecfdf5;
+      --ok-border: #a7f3d0;
+      --radius: 10px;
+      --radius-sm: 6px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --mono: "Cascadia Code", "Fira Code", "Consolas", ui-monospace, monospace;
+      --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Inter", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 14.2px;
+    }
+
+    /* Sticky Top Executive Bar */
+    .topbar {
+      background: var(--navy);
+      color: #f8fafc;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 18px rgba(11, 22, 44, 0.22);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 11px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #2563eb, #0284c7);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 13px;
+      color: #fff;
+      letter-spacing: 0.02em;
+      flex-shrink: 0;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .brand-title { font-size: 14.5px; font-weight: 700; letter-spacing: -0.01em; }
+    .brand-sub { font-size: 11.8px; color: #94a3b8; }
+
+    .nav-links { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Container */
+    .container { max-width: 1320px; margin: 0 auto; padding: 24px 24px 64px; }
+
+    /* Executive Portfolio Hero */
+    .hero {
+      background: linear-gradient(135deg, #0b162c 0%, #162a50 60%, #1d3b6e 100%);
+      color: #f8fafc;
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      box-shadow: 0 8px 24px rgba(11, 22, 44, 0.16);
+      margin-bottom: 22px;
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+      background: rgba(37, 99, 235, 0.22);
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .hero-thesis {
+      margin: 0 0 16px;
+      color: #cbd5e1;
+      font-size: 14.3px;
+      max-width: 72ch;
+    }
+    .fw-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+    .fw-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #e2e8f0;
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .hero-kv label {
+      display: block;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      font-weight: 700;
+    }
+    .hero-kv span { font-size: 13px; font-weight: 600; color: #f8fafc; }
+    .provenance-note {
+      grid-column: 1 / -1;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 10px;
+      font-size: 11.8px;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    /* Section Card */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      overflow: hidden;
+      scroll-margin-top: 72px;
+    }
+    .section-header {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(to bottom, #ffffff, #f9fbfe);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-bottom: 3px;
+    }
+    .section-header h2 { margin: 0; font-size: 18.5px; letter-spacing: -0.015em; }
+    .section-desc { margin: 4px 0 0; color: var(--text-muted); font-size: 13.4px; max-width: 82ch; }
+    .section-body { padding: 22px 24px; }
+
+    /* Badges & Monospace IDs */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.2px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .badge-critical { background: var(--critical-bg); color: var(--critical); border-color: var(--critical-border); }
+    .badge-high { background: var(--high-bg); color: var(--high); border-color: var(--high-border); }
+    .badge-ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok-border); }
+    .badge-blue { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+    .badge-indigo { background: var(--indigo-bg); color: var(--indigo); border-color: var(--indigo-border); }
+    .badge-teal { background: var(--teal-bg); color: var(--teal); border-color: var(--teal-border); }
+    .badge-neutral { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+
+    .code-id {
+      font-family: var(--mono);
+      font-size: 11.8px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 1.5px 6px;
+      border-radius: 4px;
+      border: 1px solid #dde3ec;
+      white-space: nowrap;
+    }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+
+    /* Buttons & Filter Pills */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 6px;
+      font-size: 12.2px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: #f8fafc; border-color: var(--accent); color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: #1e40af; color: #fff; }
+    .btn-dark { background: #334155; color: #f8fafc; border-color: #475569; }
+    .btn-dark:hover { background: #475569; color: #fff; }
+    .pill-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .pill-btn {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 11.8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .pill-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    /* Framework Governance Section (SABSA + TOGAF + NIST) */
+    .fw-tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .fw-tab {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 12.8px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .fw-tab.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .fw-pane { display: none; }
+    .fw-pane.active { display: block; }
+
+    /* TOGAF ADM Rail */
+    .adm-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .adm-card {
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 12px 13px;
+      background: var(--surface-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .adm-phase {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+    .adm-card h4 { margin: 0; font-size: 13.8px; }
+    .adm-card p { margin: 0; font-size: 12.4px; color: var(--text-muted); }
+
+    .bb-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .bb-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      background: #fff;
+    }
+    .bb-box.abb { border-left: 4px solid var(--indigo); }
+    .bb-box.sbb { border-left: 4px solid var(--teal); }
+    .bb-box h4 { margin: 0 0 6px; font-size: 13.2px; }
+    .bb-box ul { margin: 0; padding-left: 18px; font-size: 12.8px; color: var(--text-muted); }
+    .bb-box li { margin-bottom: 4px; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+    table { width: 100%; border-collapse: collapse; font-size: 12.9px; }
+    th {
+      text-align: left;
+      background: #eef2f7;
+      color: #1e293b;
+      font-size: 11.2px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 9px 11px; border-bottom: 1px solid #edf2f7; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    /* SABSA Matrix highlight */
+    .sabsa-table td:first-child {
+      font-weight: 700;
+      background: #f8fafc;
+      color: var(--navy);
+      white-space: nowrap;
+      border-right: 1px solid var(--border);
+    }
+    .bap-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .bap-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      background: var(--surface-subtle);
+    }
+    .bap-card strong { display: block; font-size: 12.8px; color: var(--navy); }
+    .bap-card span { font-size: 12px; color: var(--text-muted); }
+
+    /* Scope & Interactive Diagram */
+    .scope-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+    .scope-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 15px;
+      background: var(--surface-subtle);
+    }
+    .scope-box.in-scope { border-left: 4px solid var(--accent); }
+    .scope-box.out-scope { border-left: 4px solid #94a3b8; }
+    .scope-box h4 {
+      margin: 0 0 6px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+    .scope-box ul { margin: 0; padding-left: 18px; font-size: 13.2px; }
+
+    .diagram-layout {
+      display: grid;
+      grid-template-columns: 1.85fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+      margin-bottom: 20px;
+    }
+    .diagram-canvas {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: #fcfdff;
+      padding: 12px;
+      overflow-x: auto;
+    }
+    .diagram-canvas svg { width: 100%; min-width: 680px; height: auto; display: block; }
+    .svg-node { cursor: pointer; }
+    .svg-node:hover rect.node-box { stroke: #1d4ed8; stroke-width: 2.2; }
+    .svg-node.selected rect.node-box { stroke: #1d4ed8; stroke-width: 2.6; filter: drop-shadow(0 2px 6px rgba(29,78,216,0.22)); }
+
+    .inspector-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .inspector-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.2px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-soft);
+      font-weight: 700;
+    }
+    .inspector-card h3 { margin: 0; font-size: 15.5px; }
+    .inspector-kv {
+      display: grid;
+      grid-template-columns: 102px 1fr;
+      gap: 6px 10px;
+      font-size: 12.6px;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin: 0;
+    }
+    .inspector-kv dt { color: var(--text-soft); font-weight: 700; }
+    .inspector-kv dd { margin: 0; color: var(--text); }
+
+    /* Step 2: Threat Exercise */
+    .workshop-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--navy);
+      color: #f8fafc;
+      padding: 13px 18px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+    }
+    .agenda-steps { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12.6px; }
+    .agenda-chip {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+    .agenda-chip strong { color: #93c5fd; }
+    .timer-box { display: flex; align-items: center; gap: 9px; }
+    .timer-readout {
+      font-family: var(--mono);
+      font-size: 17px;
+      font-weight: 700;
+      color: #38bdf8;
+      min-width: 56px;
+      text-align: center;
+    }
+
+    .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .risk-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 15px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .risk-card.p1 { border-color: var(--critical-border); box-shadow: inset 0 3px 0 var(--critical); background: linear-gradient(to bottom, #fffafa, #ffffff 28%); }
+    .risk-card.p2 { box-shadow: inset 0 3px 0 var(--high); }
+    .risk-card.p3 { box-shadow: inset 0 3px 0 #d97706; }
+    .risk-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .risk-card h3 { margin: 0; font-size: 15px; line-height: 1.3; }
+    .risk-block {
+      font-size: 12.7px;
+      background: var(--surface-subtle);
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 9px 11px;
+    }
+    .risk-block strong.lbl {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+      margin-bottom: 3px;
+    }
+    .score-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      color: var(--text-muted);
+    }
+
+    /* Step 3: Control & Automation */
+    .control-grid { display: grid; grid-template-columns: 1.05fr 1.25fr; gap: 20px; }
+    .delta-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+    .delta-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
+    }
+    .delta-card .label { font-size: 10.8px; text-transform: uppercase; color: var(--text-soft); font-weight: 700; }
+    .delta-card .val { font-size: 18px; font-weight: 800; margin-top: 2px; }
+    .delta-card .sub { font-size: 11.4px; color: var(--text-muted); }
+
+    .code-panel {
+      border: 1px solid #1e293b;
+      border-radius: var(--radius-sm);
+      background: #0f172a;
+      color: #e2e8f0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .code-tabs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #1e293b;
+      padding: 6px 10px;
+      border-bottom: 1px solid #334155;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .code-tab-group { display: flex; gap: 4px; flex-wrap: wrap; }
+    .code-tab {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 11.8px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .code-tab.active { background: #0f172a; color: #f8fafc; }
+    .code-panel pre {
+      margin: 0;
+      padding: 14px 16px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.55;
+      overflow-x: auto;
+      color: #e2e8f0;
+    }
+    .code-pane { display: none; }
+    .code-pane.active { display: block; }
+
+    /* Step 4: One-Pagers */
+    .onepager-stage { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .onepager-stage.side-by-side { grid-template-columns: 1fr 1fr; }
+    .onepager {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .onepager.hidden { display: none; }
+    .onepager-head {
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .onepager.eng .onepager-head { background: linear-gradient(135deg, #0b162c, #1e293b); color: #f8fafc; }
+    .onepager.exec .onepager-head { background: linear-gradient(135deg, #1e3a8a, #1d4ed8); color: #fff; }
+    .onepager-head h3 { margin: 2px 0 0; font-size: 16.5px; }
+    .onepager-head .sub { font-size: 12px; opacity: 0.86; margin-top: 3px; }
+    .onepager-body { padding: 16px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+    .onepager-stage.side-by-side .onepager-body { grid-template-columns: 1fr; }
+    .op-block {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      background: var(--surface-subtle);
+    }
+    .op-block h4 {
+      margin: 0 0 6px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+    .op-block p { margin: 0 0 7px; font-size: 13px; }
+    .op-block p:last-child { margin-bottom: 0; }
+    .op-block ul { margin: 0; padding-left: 18px; font-size: 12.8px; }
+    .op-block li { margin-bottom: 4px; }
+    .onepager-foot {
+      padding: 9px 18px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      font-size: 11.6px;
+      color: var(--text-soft);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Step 5: Outcomes & Iteration */
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+    .kpi-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      background: var(--surface-subtle);
+    }
+    .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-soft); font-weight: 700; }
+    .kpi-value { font-size: 22px; font-weight: 800; color: var(--ok); margin: 4px 0 2px; letter-spacing: -0.02em; }
+    .kpi-value.neutral { color: var(--navy); }
+    .kpi-note { font-size: 11.8px; color: var(--text-muted); }
+
+    .verify-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; margin-top: 18px; }
+    .checklist-card, .iterate-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 15px;
+      background: var(--surface-subtle);
+    }
+    .checklist-card h4, .iterate-card h4 { margin: 0 0 10px; font-size: 14px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      font-size: 12.8px;
+      cursor: pointer;
+    }
+    .check-item input { margin-top: 3px; accent-color: var(--ok); cursor: pointer; }
+    .check-item.done { border-color: var(--ok-border); background: #f6fef9; }
+    .progress-track { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #10b981, #059669); width: 0%; transition: width 0.25s ease; }
+
+    .log-form { display: flex; gap: 8px; margin-top: 10px; }
+    .log-form input {
+      flex: 1;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      font-size: 12.8px;
+      font-family: var(--sans);
+    }
+    .iter-list { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .iter-list li {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 12.7px;
+    }
+    .iter-list li small { display: block; color: var(--text-soft); font-size: 11.2px; margin-top: 2px; }
+
+    /* Appendix / Accuracy Ledger */
+    .ref-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .ref-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      background: var(--surface-subtle);
+    }
+    .ref-card h4 { margin: 0 0 6px; font-size: 13.5px; color: var(--navy); }
+    .ref-card ul { margin: 0; padding-left: 18px; font-size: 12.4px; color: var(--text-muted); }
+    .ref-card li { margin-bottom: 4px; }
+
+    footer { text-align: center; color: var(--text-soft); font-size: 12px; margin-top: 10px; }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .hero, .diagram-layout, .control-grid, .verify-grid, .onepager-stage.side-by-side, .bb-split, .ref-grid { grid-template-columns: 1fr; }
+      .adm-grid { grid-template-columns: repeat(2, 1fr); }
+      .risk-grid { grid-template-columns: 1fr; }
+      .kpi-row, .bap-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .scope-strip, .onepager-body, .delta-cards, .kpi-row, .adm-grid, .bap-strip { grid-template-columns: 1fr; }
+      .topbar-inner { padding: 10px 14px; }
+      .container { padding: 14px 14px 48px; }
+      .hero { padding: 20px; }
+    }
+
+    /* Print Modes: Full Portfolio PDF vs One-Pager Only */
+    @media print {
+      body { background: #fff; font-size: 11.5px; }
+      .topbar, .timer-box, .log-form, .print-hide { display: none !important; }
+      .section { box-shadow: none; break-inside: avoid; }
+      body.print-onepager-only .hero,
+      body.print-onepager-only #frameworks,
+      body.print-onepager-only #step1,
+      body.print-onepager-only #step2,
+      body.print-onepager-only #step3,
+      body.print-onepager-only #step5,
+      body.print-onepager-only #appendix,
+      body.print-onepager-only footer { display: none !important; }
+      body.print-onepager-only #step4 { border: none; margin: 0; }
+      body.print-onepager-only #step4 .section-header { display: none !important; }
+      body.print-onepager-only #step4 .section-body { padding: 0; }
+      body.print-onepager-only .onepager-body { grid-template-columns: 1fr 1fr !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">CV</div>
+        <div>
+          <div class="brand-title">Cristian Vizcaino · VP of Cybersecurity Architecture job sample</div>
+          <div class="brand-sub">Portfolio Case Study · SABSA · TOGAF 10 ADM · MITRE ATT&amp;CK · NIST CSF 2.0 / 800-53r5 / 800-63B</div>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Case study navigation">
+        <a href="#frameworks">Frameworks</a>
+        <a href="#step1">1. Scope &amp; Flows</a>
+        <a href="#step2">2. Threat Model</a>
+        <a href="#step3">3. Control &amp; IaC</a>
+        <a href="#step4">4. One-Pagers</a>
+        <a href="#step5">5. Governance</a>
+        <a href="#appendix">References</a>
+        <button class="btn btn-dark print-hide" id="printFullBtn" type="button" style="padding:5px 10px; font-size:11.8px;">Export Full PDF</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Executive VP Portfolio Hero -->
+    <section class="hero">
+      <div>
+        <div class="hero-eyebrow">Cristian Vizcaino · VP of Cybersecurity Architecture job sample · Executive Portfolio Artifact</div>
+        <h1>Business-Driven, Threat-Informed Security Architecture in Practice</h1>
+        <p class="hero-thesis">
+          Strategy without engineering verification becomes shelfware; tactical controls without business
+          traceability waste capital. This reference case study demonstrates an executive security architecture
+          operating model that unifies <strong>SABSA</strong> business-attribute traceability, <strong>TOGAF 10 ADM</strong>
+          enterprise governance, <strong>MITRE ATT&amp;CK</strong> threat-informed defense, and <strong>NIST</strong>
+          control &amp; assurance standards into an incremental, automatable, and verifiable delivery loop.
+        </p>
+        <div class="fw-pills">
+          <span class="fw-pill">SABSA 6×6 Matrix &amp; BAP</span>
+          <span class="fw-pill">TOGAF Standard 10th Ed. ADM</span>
+          <span class="fw-pill">MITRE ATT&amp;CK Enterprise</span>
+          <span class="fw-pill">NIST CSF 2.0</span>
+          <span class="fw-pill">NIST SP 800-53 Rev. 5</span>
+          <span class="fw-pill">NIST SP 800-63B (AAL3)</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-kv">
+          <label>Prepared By</label>
+          <span>Cristian Vizcaino</span>
+        </div>
+        <div class="hero-kv">
+          <label>Role Perspective</label>
+          <span>VP of Cybersecurity Architecture job sample</span>
+        </div>
+        <div class="hero-kv">
+          <label>Scoped Reference System</label>
+          <span>NovaPay Billing &amp; Admin (v2.4)</span>
+        </div>
+        <div class="hero-kv">
+          <label>Primary ADR / Assurance</label>
+          <span>ADR-SEC-014 · SOC 2 CC6.1 · PCI 8.4.3</span>
+        </div>
+        <div class="provenance-note">
+          <strong>Portfolio Provenance Note:</strong> <em>NovaPay Billing &amp; Admin Service</em> is a sanitized,
+          representative SaaS reference architecture created for executive hiring evaluation. All framework
+          classifications, control IDs, and technical mechanisms are standards-validated; operational telemetry
+          figures in Step 5 illustrate the target verification model without exposing proprietary employer data.
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- FRAMEWORK ALIGNMENT: SABSA · TOGAF 10 · NIST · ATT&CK     -->
+    <!-- ========================================================= -->
+    <section id="frameworks" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Enterprise Architecture &amp; Standards Integration</div>
+          <h2>The Golden Thread: SABSA, TOGAF 10 ADM, NIST &amp; MITRE ATT&amp;CK</h2>
+          <p class="section-desc">
+            Rather than treating frameworks as competing checklists, each serves a distinct executive purpose:
+            <strong>SABSA</strong> anchors controls to business value, <strong>TOGAF 10</strong> governs enterprise delivery
+            (ABBs → SBBs), <strong>MITRE ATT&amp;CK</strong> validates adversarial realism, and <strong>NIST</strong> provides auditable control baselines.
+          </p>
+        </div>
+        <span class="badge badge-indigo">Standards-Verified Mapping</span>
+      </div>
+
+      <div class="section-body">
+        <div class="fw-tabs" role="tablist">
+          <button class="fw-tab active" data-fw="sabsa" type="button" role="tab">SABSA 6×6 Matrix &amp; BAP</button>
+          <button class="fw-tab" data-fw="togaf" type="button" role="tab">TOGAF 10 ADM &amp; ABBs/SBBs</button>
+          <button class="fw-tab" data-fw="nist" type="button" role="tab">NIST CSF 2.0 · 800-53r5 · 800-63B</button>
+          <button class="fw-tab" data-fw="attack" type="button" role="tab">MITRE ATT&amp;CK Threat Crosswalk</button>
+        </div>
+
+        <!-- TAB 1: SABSA -->
+        <div class="fw-pane active" data-fw-pane="sabsa">
+          <p style="margin:0 0 12px; color:var(--text-muted); font-size:13.2px;">
+            <strong>SABSA Business Attributes Profile (BAP):</strong> Before selecting any security technology, architecture translates executive risk appetite into measurable business attributes, then traces them top-down across all six SABSA layers and six Zachman-derived interrogatives (<em>What, Why, How, Who, Where, When</em>).
+          </p>
+          <div class="bap-strip">
+            <div class="bap-card">
+              <strong>Authorized &amp; Fraud-Resistant</strong>
+              <span>Metric: 0 unauthorized refund payouts or password-only admin logins on <span class="code-id">/admin/*</span>.</span>
+            </div>
+            <div class="bap-card">
+              <strong>Accountable &amp; Auditable</strong>
+              <span>Metric: 100% of privileged actions bound to verified hardware-backed identity in WORM SIEM logs.</span>
+            </div>
+            <div class="bap-card">
+              <strong>Least-Privileged &amp; Bounded</strong>
+              <span>Metric: Blast radius constrained by 15-min admin auth freshness and scoped cloud IAM roles.</span>
+            </div>
+            <div class="bap-card">
+              <strong>Compliant &amp; Friction-Aware</strong>
+              <span>Metric: Continuous SOC 2 CC6.1 / PCI DSS 8.4.3 evidence with &lt;3s admin authentication overhead.</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="sabsa-table">
+              <thead>
+                <tr>
+                  <th>SABSA Layer (Viewpoint)</th>
+                  <th>Assets (What)</th>
+                  <th>Motivation (Why)</th>
+                  <th>Process (How)</th>
+                  <th>People (Who)</th>
+                  <th>Location (Where)</th>
+                  <th>Time (When)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Contextual<br><small style="font-weight:400; color:var(--text-soft)">Business View</small></td>
+                  <td>48k customer billing relationships, recurring revenue ledger, brand trust</td>
+                  <td>Prevent fraudulent refunds, PII breach liability, and audit failure</td>
+                  <td>Customer invoicing, support refund adjustments, dispute resolution</td>
+                  <td>Customers, Finance/Support Ops (14 staff), Executive Sponsors</td>
+                  <td>Public SaaS ingress, cloud VPC, Stripe &amp; Okta SaaS ecosystems</td>
+                  <td>24×7 billing availability; quarterly SOC 2 / annual PCI assessments</td>
+                </tr>
+                <tr>
+                  <td>2. Conceptual<br><small style="font-weight:400; color:var(--text-soft)">Architect's View</small></td>
+                  <td>Tier-0 Admin Plane &amp; Confidential Customer PII</td>
+                  <td>Risk-driven control objectives (BAP: Authorized, Accountable, Bounded)</td>
+                  <td>Phishing-resistant privileged authentication &amp; zero-trust edge gating</td>
+                  <td>Workforce Privileged Trust Domain vs. External Customer Domain</td>
+                  <td>5 Trust Boundaries (<span class="code-id">TB-0</span> to <span class="code-id">TB-4</span>) isolating untrusted edge from data tier</td>
+                  <td>Iterative 2-week security architecture delivery cycles (Cycle 1 → 3)</td>
+                </tr>
+                <tr>
+                  <td>3. Logical<br><small style="font-weight:400; color:var(--text-soft)">Designer's View</small></td>
+                  <td>Scoped OIDC ID/Access tokens, Billing DB schema, WORM audit records</td>
+                  <td>Policy: Privileged access requires hardware-backed MFA &amp; fresh auth</td>
+                  <td>Edge Policy Decision Point (PDP) validating JWT <span class="code-id">amr</span>, group &amp; <span class="code-id">auth_time</span></td>
+                  <td>RBAC logical role <span class="code-id">billing-admins</span> &amp; break-glass emergency role</td>
+                  <td>Logical DMZ API Gateway choke point fronting private VPC services</td>
+                  <td>≤ 15-min admin auth freshness; 12-hr max IdP session; 48h shadow window</td>
+                </tr>
+                <tr>
+                  <td>4. Physical<br><small style="font-weight:400; color:var(--text-soft)">Implementer's View</small></td>
+                  <td>PostgreSQL AES-256 (AWS KMS CMK), S3 Object Lock audit store</td>
+                  <td>NIST SP 800-63B AAL3 &amp; RFC 8176 <span class="code-id">hwk</span>/<span class="code-id">mfa</span> verification standards</td>
+                  <td>AWS API Gateway custom authorizer executing OPA Rego policy; mTLS to DB</td>
+                  <td>Okta Workforce Directory &amp; FIPS-validated FIDO2 hardware keys</td>
+                  <td>Cloud Private Subnets, WAF + API Gateway Edge, Okta/Stripe APIs</td>
+                  <td>NTP-synced epoch checks (<span class="code-id">auth_time</span> ≤ 900s); 5-min webhook tolerance</td>
+                </tr>
+                <tr>
+                  <td>5. Component<br><small style="font-weight:400; color:var(--text-soft)">Builder's View</small></td>
+                  <td><span class="code-id">admin_authz.rego</span>, <span class="code-id">admin_route.tf</span>, <span class="code-id">test_admin_mfa_enforcement.py</span></td>
+                  <td>Prevent silent regression via Policy-as-Code &amp; CI negative E2E gates</td>
+                  <td>RS256 JWKS verification, pytest HTTP 403 assertion, Terraform plan gate</td>
+                  <td>CI/CD workload identity &amp; GitOps CODEOWNERS (SecArch + SRE)</td>
+                  <td>Ingress route <span class="code-id">ANY /admin/{proxy+}</span> &amp; GitHub Actions runner</td>
+                  <td>Every pull request + nightly production staging regression schedule</td>
+                </tr>
+                <tr>
+                  <td>6. Service Mgmt<br><small style="font-weight:400; color:var(--text-soft)">Operational View</small></td>
+                  <td>Continuous compliance telemetry &amp; immutable audit evidence</td>
+                  <td>Operational risk assurance &amp; continuous effectiveness verification</td>
+                  <td>Shadow-mode monitoring, break-glass incident paging, ADR lifecycle</td>
+                  <td>SecOps on-call, Billing Platform SRE, Internal Audit</td>
+                  <td>Central SIEM dashboard (<span class="code-id">gw_mfa_compliance</span>) &amp; PagerDuty routing</td>
+                  <td>Real-time alerting (&lt;60s break-glass SLA); 30-day KPI &amp; Cycle 2 review</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 2: TOGAF 10 ADM -->
+        <div class="fw-pane" data-fw-pane="togaf">
+          <p style="margin:0 0 12px; color:var(--text-muted); font-size:13.2px;">
+            <strong>TOGAF Standard (10th Edition) ADM Integration:</strong> Security is embedded as a cross-cutting discipline across every ADM phase—never bolted on at the end. Capabilities are defined first as vendor-neutral <strong>Architecture Building Blocks (ABBs)</strong> and realized via concrete <strong>Solution Building Blocks (SBBs)</strong> governed through Architecture Contracts.
+          </p>
+          <div class="adm-grid">
+            <div class="adm-card">
+              <div class="adm-phase">Preliminary &amp; Phase A</div>
+              <h4>Architecture Vision</h4>
+              <p>Define small-scope boundary (NovaPay v2.4), executive stakeholders, risk appetite, and compliance drivers (SOC 2 CC6.1, PCI DSS 8.4.3).</p>
+              <span class="code-id">Step 1 Scope Box</span>
+            </div>
+            <div class="adm-card">
+              <div class="adm-phase">Phases B &amp; C</div>
+              <h4>Business, Data &amp; App</h4>
+              <p>Map critical PII/financial data flows (<span class="code-id">DF-1</span>–<span class="code-id">DF-6</span>), trust boundaries (<span class="code-id">TB-0</span>–<span class="code-id">TB-4</span>), and logical security <strong>ABBs</strong>.</p>
+              <span class="code-id">Step 1 Diagram + Table</span>
+            </div>
+            <div class="adm-card">
+              <div class="adm-phase">Phases D &amp; E</div>
+              <h4>Tech &amp; Opportunities</h4>
+              <p>Run 15-min threat gap analysis; select concrete <strong>SBBs</strong> (API GW + OPA + Okta FIDO2) and define shadow-mode Transition Architecture.</p>
+              <span class="code-id">Steps 2 &amp; 3</span>
+            </div>
+            <div class="adm-card">
+              <div class="adm-phase">Phases F &amp; G</div>
+              <h4>Migration &amp; Governance</h4>
+              <p>Publish dual Engineer/Executive One-Pagers, execute 3-day zero-downtime cutover, and enforce Architecture Compliance via CI E2E &amp; Terraform gates.</p>
+              <span class="code-id">Steps 3, 4 &amp; 5</span>
+            </div>
+            <div class="adm-card">
+              <div class="adm-phase">Phase H &amp; Req Mgmt</div>
+              <h4>Change Management</h4>
+              <p>Monitor live effectiveness KPIs, maintain <span class="code-id">ADR-SEC-014..016</span> in the Architecture Repository, and trigger Cycle 2 (<span class="code-id">RISK-02</span> IAM scoping).</p>
+              <span class="code-id">Step 5 Loop</span>
+            </div>
+          </div>
+
+          <div class="bb-split">
+            <div class="bb-box abb">
+              <h4>Architecture Building Blocks (ABBs — Vendor-Neutral Capabilities)</h4>
+              <ul>
+                <li><span class="code-id">ABB-SEC-01</span> <strong>Privileged Edge Policy Enforcement:</strong> Centralized PEP/PDP validating cryptographic MFA claims &amp; session freshness prior to internal routing.</li>
+                <li><span class="code-id">ABB-SEC-02</span> <strong>Workload Least-Privilege Identity:</strong> Resource-scoped, short-lived credentials for compute accessing restricted data tiers (Cycle 2).</li>
+                <li><span class="code-id">ABB-SEC-03</span> <strong>Immutable Security Audit Telemetry:</strong> Tamper-evident logging of all privileged auth decisions and emergency overrides.</li>
+              </ul>
+            </div>
+            <div class="bb-box sbb">
+              <h4>Solution Building Blocks (SBBs — Concrete Deployed Realizations)</h4>
+              <ul>
+                <li><span class="code-id">SBB-SEC-01</span> <strong>AWS API Gateway v2 + OPA Rego Authorizer + Okta OIDC (FIDO2/WebAuthn):</strong> Enforces RFC 8176 <span class="code-id">hwk</span>/<span class="code-id">mfa</span> + 900s <span class="code-id">auth_time</span>.</li>
+                <li><span class="code-id">SBB-SEC-02</span> <strong>AWS IAM Access Analyzer + Scoped KMS Grants + IMDSv2 (hop=1):</strong> Eliminates wildcard policies on Billing Worker (Cycle 2).</li>
+                <li><span class="code-id">SBB-SEC-03</span> <strong>S3 Object Lock (Compliance Mode) + SIEM Alerting + Pytest CI Gate:</strong> Provides automated regression blocking &amp; audit evidence.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: NIST SUITE -->
+        <div class="fw-pane" data-fw-pane="nist">
+          <p style="margin:0 0 12px; color:var(--text-muted); font-size:13.2px;">
+            <strong>NIST Standards Alignment:</strong> Maps each architecture workflow step to exact, verified outcomes across <strong>NIST CSF 2.0</strong>, <strong>NIST SP 800-53 Rev. 5</strong>, and <strong>NIST SP 800-63B</strong>.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Workflow Step</th>
+                  <th>NIST CSF 2.0 Subcategories</th>
+                  <th>NIST SP 800-53 Rev. 5 Controls</th>
+                  <th>NIST SP 800-63B / Assurance Linkage</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Step 1:</strong> Scope, Assets &amp; Data Flows</td>
+                  <td>
+                    <span class="code-id">ID.AM-02</span> Software/service inventory<br>
+                    <span class="code-id">ID.AM-03</span> Authorized network data flows<br>
+                    <span class="code-id">ID.AM-05</span> Asset prioritization by criticality
+                  </td>
+                  <td>
+                    <span class="code-id">SC-8</span> Transmission Confidentiality and Integrity<br>
+                    <span class="code-id">AU-9</span> Protection of Audit Information
+                  </td>
+                  <td>Establishes system boundary &amp; separates Stripe-tokenized billing flow from raw CDE scope.</td>
+                </tr>
+                <tr>
+                  <td><strong>Step 2:</strong> 15-Min Threat Exercise</td>
+                  <td>
+                    <span class="code-id">GV.RM-06</span> Standardized risk prioritization<br>
+                    <span class="code-id">ID.RA-03</span> Internal &amp; external threats identified<br>
+                    <span class="code-id">ID.RA-04</span> Likelihood &amp; impact recorded<br>
+                    <span class="code-id">ID.RA-05</span> Inherent risk informs response
+                  </td>
+                  <td>
+                    Risk-driven control tailoring aligned with threat-informed defense (MITRE ATT&amp;CK + STRIDE).
+                  </td>
+                  <td>Prioritizes <span class="code-id">RISK-01</span> (20/25) over lower-severity items for immediate high-ROI reduction.</td>
+                </tr>
+                <tr>
+                  <td><strong>Step 3:</strong> Incremental Control (<span class="code-id">CTRL-01</span>)</td>
+                  <td>
+                    <span class="code-id">PR.AA-01</span> Identities &amp; credentials managed<br>
+                    <span class="code-id">PR.AA-03</span> Users, services &amp; hardware authenticated<br>
+                    <span class="code-id">PR.AA-04</span> Identity assertions protected &amp; verified<br>
+                    <span class="code-id">PR.AA-05</span> Least privilege &amp; entitlement policy
+                  </td>
+                  <td>
+                    <span class="code-id">IA-2(1)</span> Multi-Factor Auth to Privileged Accounts<br>
+                    <span class="code-id">IA-2(6)</span> Access to Accounts — Separate Device<br>
+                    <span class="code-id">AC-6</span> / <span class="code-id">AC-6(1)</span> Least Privilege<br>
+                    <span class="code-id">AC-12</span> Session Termination
+                  </td>
+                  <td>
+                    <strong>NIST SP 800-63B AAL3:</strong> FIPS-validated hardware cryptographic authenticator, user intent, 12h max / 15m inactivity reauth.<br>
+                    <strong>SOC 2 CC6.1</strong> &amp; <strong>PCI DSS v4.0.1 Req 8.4.3</strong>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Step 4:</strong> Engineer &amp; Executive One-Pagers</td>
+                  <td>
+                    <span class="code-id">GV.RM-01</span> Risk objectives agreed by stakeholders<br>
+                    <span class="code-id">GV.RM-02</span> Risk appetite &amp; tolerance communicated<br>
+                    <span class="code-id">ID.RA-06</span> Risk responses planned &amp; communicated
+                  </td>
+                  <td>
+                    <span class="code-id">CM-3</span> Configuration Change Control (GitOps PR &amp; Architecture Contract approval)
+                  </td>
+                  <td>Documents explicit residual risk acceptance for executive sign-off &amp; audit trail.</td>
+                </tr>
+                <tr>
+                  <td><strong>Step 5:</strong> Track, Verify &amp; Iterate</td>
+                  <td>
+                    <span class="code-id">DE.CM-01</span> Network services monitored<br>
+                    <span class="code-id">DE.CM-03</span> Personnel activity monitored<br>
+                    <span class="code-id">GV.OV-01</span> Strategy outcomes reviewed<br>
+                    <span class="code-id">GV.OV-03</span> Risk management performance evaluated
+                  </td>
+                  <td>
+                    <span class="code-id">AU-2</span> Event Logging<br>
+                    <span class="code-id">AU-9</span> Protection of Audit Information<br>
+                    <span class="code-id">CA-7</span> Continuous Monitoring
+                  </td>
+                  <td>Automates continuous assurance via CI E2E gates and SIEM compliance queries.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 4: MITRE ATT&CK -->
+        <div class="fw-pane" data-fw-pane="attack">
+          <p style="margin:0 0 12px; color:var(--text-muted); font-size:13.2px;">
+            <strong>MITRE ATT&amp;CK Enterprise Mapping:</strong> Grounds every workshop risk in documented adversary tradecraft and maps controls directly to ATT&amp;CK mitigations and residual threat coverage.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Risk ID</th>
+                  <th>MITRE ATT&amp;CK Techniques (Exact IDs)</th>
+                  <th>ATT&amp;CK Mitigations</th>
+                  <th>Control Coverage &amp; Residual Gap</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="code-id">RISK-01</span><br><span class="badge badge-critical">Cycle 1</span></td>
+                  <td>
+                    <span class="code-id">T1566</span> Phishing<br>
+                    <span class="code-id">T1110.004</span> Brute Force: Credential Stuffing<br>
+                    <span class="code-id">T1078</span> Valid Accounts<br>
+                    <span class="code-id">T1550.004</span> Use Alternate Auth Material: Web Session Cookie
+                  </td>
+                  <td>
+                    <span class="code-id">M1032</span> Multi-factor Authentication<br>
+                    <span class="code-id">M1026</span> Privileged Account Management<br>
+                    <span class="code-id">M1018</span> User Account Management
+                  </td>
+                  <td><strong>Covered:</strong> <span class="code-id">T1566</span>, <span class="code-id">T1110.004</span>, password-only <span class="code-id">T1078</span> blocked by FIDO2 <span class="code-id">hwk</span>.<br><strong>Residual:</strong> <span class="code-id">T1550.004</span> bounded to ≤15-min token TTL; mitigated further by endpoint EDR &amp; future device-bound tokens.</td>
+                </tr>
+                <tr>
+                  <td><span class="code-id">RISK-02</span><br><span class="badge badge-high">Cycle 2</span></td>
+                  <td>
+                    <span class="code-id">T1552.005</span> Unsecured Credentials: Cloud Instance Metadata API<br>
+                    <span class="code-id">T1078.004</span> Valid Accounts: Cloud Accounts<br>
+                    <span class="code-id">T1530</span> Data from Cloud Storage
+                  </td>
+                  <td>
+                    <span class="code-id">M1026</span> Privileged Account Management<br>
+                    <span class="code-id">M1018</span> User Account Management<br>
+                    <span class="code-id">M1030</span> Network Segmentation
+                  </td>
+                  <td><strong>Planned (ADR-SEC-015):</strong> IMDSv2 (hop limit = 1), IAM Access Analyzer resource scoping, single-ARN KMS key policy, and CI check blocking <span class="code-id">Resource: "*"</span>.</td>
+                </tr>
+                <tr>
+                  <td><span class="code-id">RISK-03</span><br><span class="badge badge-neutral">Cycle 3</span></td>
+                  <td>
+                    <span class="code-id">T1190</span> Exploit Public-Facing Application<br>
+                    <span class="code-id">T1565</span> Data Manipulation
+                  </td>
+                  <td>
+                    Cryptographic payload authentication (HMAC-SHA256) &amp; replay prevention (<span class="code-id">SC-8</span>)
+                  </td>
+                  <td><strong>Planned (ADR-SEC-016):</strong> Strict 5-min timestamp validation, persisted <span class="code-id">event_id</span> idempotency table, and negative webhook forgery contract tests.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STEP 1: SCOPE, ASSETS, TRUST BOUNDARIES & DATA FLOWS      -->
+    <!-- ========================================================= -->
+    <section id="step1" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Step 1 · TOGAF Phases A–C · SABSA Contextual–Logical · NIST ID.AM-02/03/05</div>
+          <h2>Inventory Scope, Critical Assets, Trust Boundaries &amp; Data Flows</h2>
+          <p class="section-desc">Keep scope intentionally bounded to one service so leadership and engineering converge rapidly. Click any component in the diagram to inspect its SABSA, NIST, and ATT&amp;CK profile.</p>
+        </div>
+        <span class="badge badge-blue">5 Trust Boundaries · 6 Critical Assets · 6 Data Flows</span>
+      </div>
+
+      <div class="section-body">
+        <div class="scope-strip">
+          <div class="scope-box in-scope">
+            <h4>In Scope — NovaPay Billing &amp; Admin Service (v2.4)</h4>
+            <ul>
+              <li>Customer subscription &amp; invoice API (<span class="code-id">/api/v2/billing/*</span>)</li>
+              <li>Internal Ops &amp; Support Admin Portal (<span class="code-id">/admin/*</span> — 14 privileged users)</li>
+              <li>Billing PostgreSQL DB (48k customer records), AWS KMS keys, WORM audit sink, and Stripe webhooks</li>
+            </ul>
+          </div>
+          <div class="scope-box out-scope">
+            <h4>Explicitly Out of Scope (Boundary Discipline)</h4>
+            <ul>
+              <li>Raw PAN / Cardholder Data Environment (offloaded to Stripe PCI Level 1 tokenization; NovaPay is connected-to/security-impacting)</li>
+              <li>Corporate endpoint fleet / MDM posture (governed under separate Enterprise IT Security program)</li>
+              <li>Enterprise BI Data Warehouse exports (queued for Cycle 3 assessment)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Interactive SVG Architecture Diagram + Inspector -->
+        <div class="diagram-layout">
+          <div class="diagram-canvas">
+            <svg viewBox="0 0 820 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NovaPay trust boundaries, SABSA zones, and data flows">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+                </marker>
+                <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+                </marker>
+              </defs>
+
+              <!-- Trust Boundaries -->
+              <rect x="10" y="14" width="165" height="404" rx="10" fill="#fef2f2" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4" />
+              <text x="20" y="34" font-size="10.5" font-weight="700" fill="#991b1b">TB-0: UNTRUSTED INTERNET</text>
+
+              <rect x="195" y="14" width="160" height="404" rx="10" fill="#fffbeb" fill-opacity="0.55" stroke="#d97706" stroke-width="1.5" stroke-dasharray="6,4" />
+              <text x="205" y="34" font-size="10.5" font-weight="700" fill="#92400e">TB-1: EDGE / DMZ (PEP)</text>
+
+              <rect x="375" y="14" width="215" height="275" rx="10" fill="#eff6ff" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6,4" />
+              <text x="385" y="34" font-size="10.5" font-weight="700" fill="#1e40af">TB-2: PRIVATE APP VPC</text>
+
+              <rect x="610" y="14" width="198" height="275" rx="10" fill="#ecfdf5" fill-opacity="0.65" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4" />
+              <text x="620" y="34" font-size="10.5" font-weight="700" fill="#065f46">TB-3: RESTRICTED DATA</text>
+
+              <rect x="375" y="306" width="433" height="112" rx="10" fill="#f5f3ff" fill-opacity="0.6" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="6,4" />
+              <text x="385" y="326" font-size="10.5" font-weight="700" fill="#5b21b6">TB-4: EXTERNAL SAAS / THIRD-PARTY</text>
+
+              <!-- Data Flows -->
+              <line x1="158" y1="95" x2="210" y2="128" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)" />
+              <rect x="163" y="88" width="38" height="16" rx="4" fill="#fff" stroke="#cbd5e1" />
+              <text x="182" y="100" font-size="10" font-weight="700" text-anchor="middle" fill="#334155">DF-1</text>
+
+              <line x1="158" y1="215" x2="210" y2="175" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrow-red)" />
+              <rect x="160" y="195" width="44" height="16" rx="4" fill="#fef2f2" stroke="#fca5a5" />
+              <text x="182" y="207" font-size="10" font-weight="700" text-anchor="middle" fill="#b91c1c">DF-2 !</text>
+
+              <line x1="338" y1="126" x2="392" y2="100" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)" />
+              <rect x="348" y="96" width="38" height="16" rx="4" fill="#fff" stroke="#cbd5e1" />
+              <text x="367" y="108" font-size="10" font-weight="700" text-anchor="middle" fill="#334155">DF-3</text>
+
+              <line x1="338" y1="168" x2="392" y2="205" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrow-red)" />
+              <rect x="348" y="182" width="38" height="16" rx="4" fill="#fef2f2" stroke="#fca5a5" />
+              <text x="367" y="194" font-size="10" font-weight="700" text-anchor="middle" fill="#b91c1c">DF-4</text>
+
+              <line x1="570" y1="98" x2="624" y2="98" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)" />
+              <line x1="570" y1="205" x2="624" y2="122" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+              <line x1="570" y1="220" x2="624" y2="215" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+              <rect x="577" y="82" width="38" height="16" rx="4" fill="#fff" stroke="#cbd5e1" />
+              <text x="596" y="94" font-size="10" font-weight="700" text-anchor="middle" fill="#334155">DF-5</text>
+
+              <path d="M 480 340 L 480 258" stroke="#6d28d9" stroke-width="1.7" stroke-dasharray="4,3" marker-end="url(#arrow)" />
+              <path d="M 650 370 L 275 370 L 275 208" fill="none" stroke="#6d28d9" stroke-width="1.7" marker-end="url(#arrow)" />
+              <rect x="256" y="310" width="38" height="16" rx="4" fill="#f5f3ff" stroke="#c4b5fd" />
+              <text x="275" y="322" font-size="10" font-weight="700" text-anchor="middle" fill="#5b21b6">DF-6</text>
+
+              <!-- Nodes -->
+              <g class="svg-node" data-asset="A-01" tabindex="0">
+                <rect class="node-box" x="26" y="64" width="132" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+                <text x="92" y="87" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Customer Client</text>
+                <text x="92" y="104" font-size="10.2" text-anchor="middle" fill="#64748b">Web / Mobile App</text>
+                <text x="92" y="119" font-size="9.3" font-family="monospace" text-anchor="middle" fill="#475569">TLS 1.3 · OAuth2</text>
+              </g>
+
+              <g class="svg-node selected" data-asset="A-02" tabindex="0">
+                <rect class="node-box" x="26" y="182" width="132" height="74" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2" />
+                <text x="92" y="204" font-size="11.8" font-weight="700" text-anchor="middle" fill="#991b1b">Ops / Support Admin</text>
+                <text x="92" y="220" font-size="10.2" text-anchor="middle" fill="#64748b">14 Privileged Users</text>
+                <text x="92" y="236" font-size="9.3" font-weight="700" text-anchor="middle" fill="#b91c1c">T1078 · T1566 Target</text>
+                <text x="92" y="249" font-size="9" font-family="monospace" text-anchor="middle" fill="#047857">AAL3 FIDO2 Enforced</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-03" tabindex="0">
+                <rect class="node-box" x="212" y="102" width="126" height="106" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6" />
+                <text x="275" y="126" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">WAF + API GW</text>
+                <text x="275" y="143" font-size="10.2" text-anchor="middle" fill="#475569">TLS 1.3 &amp; OPA PDP</text>
+                <text x="275" y="162" font-size="9.3" font-family="monospace" text-anchor="middle" fill="#1d4ed8">ABB-SEC-01 / SBB-01</text>
+                <text x="275" y="179" font-size="9.2" font-family="monospace" text-anchor="middle" fill="#047857">IA-2(1) · PR.AA-03</text>
+                <text x="275" y="196" font-size="9.2" text-anchor="middle" fill="#64748b">A-03 · Control Gate</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-04" tabindex="0">
+                <rect class="node-box" x="394" y="64" width="176" height="68" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" />
+                <text x="482" y="87" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Billing API &amp; Worker</text>
+                <text x="482" y="104" font-size="10.2" text-anchor="middle" fill="#475569">/api/v2/billing/* · PDFs</text>
+                <text x="482" y="120" font-size="9.2" font-family="monospace" text-anchor="middle" fill="#b45309">T1552.005 · AC-6 Cycle 2</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-05" tabindex="0">
+                <rect class="node-box" x="394" y="176" width="176" height="80" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.7" />
+                <text x="482" y="199" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Admin Portal Service</text>
+                <text x="482" y="216" font-size="10.2" text-anchor="middle" fill="#475569">/admin/* · Refunds &amp; PII</text>
+                <text x="482" y="233" font-size="9.2" font-family="monospace" text-anchor="middle" fill="#b91c1c">A-05 · Tier-0 Critical</text>
+                <text x="482" y="247" font-size="9" font-family="monospace" text-anchor="middle" fill="#475569">Defense-in-depth RBAC</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-06" tabindex="0">
+                <rect class="node-box" x="626" y="64" width="166" height="72" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.6" />
+                <text x="709" y="87" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">PostgreSQL Billing DB</text>
+                <text x="709" y="104" font-size="10.2" text-anchor="middle" fill="#475569">48k Customer PII &amp; Ledger</text>
+                <text x="709" y="122" font-size="9.2" font-family="monospace" text-anchor="middle" fill="#047857">PR.DS-01 · AES-256 mTLS</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-07" tabindex="0">
+                <rect class="node-box" x="626" y="176" width="166" height="80" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.6" />
+                <text x="709" y="199" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">KMS &amp; WORM Audit Sink</text>
+                <text x="709" y="216" font-size="10.2" text-anchor="middle" fill="#475569">CMK Keys · SIEM Stream</text>
+                <text x="709" y="233" font-size="9.2" font-family="monospace" text-anchor="middle" fill="#047857">AU-2 · AU-9 · S3 Lock</text>
+                <text x="709" y="247" font-size="9" font-family="monospace" text-anchor="middle" fill="#475569">A-07 · Immutable</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-08" tabindex="0">
+                <rect class="node-box" x="394" y="340" width="176" height="62" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" />
+                <text x="482" y="363" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Corporate IdP (Okta)</text>
+                <text x="482" y="380" font-size="10.2" text-anchor="middle" fill="#475569">OIDC RS256 · WebAuthn</text>
+                <text x="482" y="394" font-size="9" font-family="monospace" text-anchor="middle" fill="#5b21b6">RFC 8176 amr: hwk, mfa</text>
+              </g>
+
+              <g class="svg-node" data-asset="A-09" tabindex="0">
+                <rect class="node-box" x="610" y="340" width="182" height="62" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" />
+                <text x="701" y="363" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Stripe Payment API</text>
+                <text x="701" y="380" font-size="10.2" text-anchor="middle" fill="#475569">PCI Tokenization &amp; Hooks</text>
+                <text x="701" y="394" font-size="9" font-family="monospace" text-anchor="middle" fill="#5b21b6">T1190/T1565 · Cycle 3</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Node Security Inspector -->
+          <aside class="inspector-card" id="assetInspector">
+            <div class="inspector-head">
+              <span>Architecture Node Inspector</span>
+              <span class="code-id" id="insId">A-02</span>
+            </div>
+            <h3 id="insName">Ops / Support Admin</h3>
+            <p id="insDesc" style="margin:0; font-size:12.8px; color:var(--text-muted);">
+              14 internal finance and support personnel accessing /admin/* over the public internet to process refunds, credit overrides, and billing exports.
+            </p>
+            <dl class="inspector-kv">
+              <dt>Trust Zone</dt><dd id="insZone">TB-0 (Untrusted Internet)</dd>
+              <dt>Criticality</dt><dd id="insCrit"><span class="badge badge-critical">Tier-0 Critical</span></dd>
+              <dt>SABSA Layer</dt><dd id="insSabsa">Contextual/Logical — Privileged Trust Domain</dd>
+              <dt>NIST Mapping</dt><dd id="insNist">PR.AA-03 · IA-2(1) · SP 800-63B AAL3</dd>
+              <dt>ATT&amp;CK Risk</dt><dd id="insRisk">T1566 · T1110.004 · T1078 (RISK-01)</dd>
+              <dt>AuthN / AuthZ</dt><dd id="insAuth">OIDC + FIPS FIDO2 (hwk, mfa) · ≤15m auth_time</dd>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Asset Inventory Table -->
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:15px;">Critical Asset &amp; Data Flow Register (<span class="code-id">ID.AM-02 / ID.AM-03 / ID.AM-05</span>)</h3>
+          <div class="pill-group" role="group" aria-label="Filter assets">
+            <button class="pill-btn active" data-filter="all" type="button">All (6)</button>
+            <button class="pill-btn" data-filter="critical" type="button">Critical (4)</button>
+            <button class="pill-btn" data-filter="high" type="button">High (2)</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="assetTable">
+            <thead>
+              <tr>
+                <th>Flow / Asset</th>
+                <th>Component &amp; Scope</th>
+                <th>Trust Crossing</th>
+                <th>Classification</th>
+                <th>NIST / TOGAF</th>
+                <th>Criticality</th>
+                <th>Owner</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-level="critical">
+                <td><span class="code-id">DF-2 / A-05</span></td>
+                <td><strong>Admin Portal (<span class="code-id">/admin/*</span>)</strong><br><small style="color:var(--text-soft)">Refunds, plan overrides, PII exports</small></td>
+                <td>TB-0 → TB-1 → TB-2</td>
+                <td>Confidential PII + Financial Control</td>
+                <td><span class="code-id">PR.AA-03</span> · <span class="code-id">IA-2(1)</span></td>
+                <td><span class="badge badge-critical">Critical</span></td>
+                <td>Billing Platform</td>
+              </tr>
+              <tr data-level="critical">
+                <td><span class="code-id">DF-1 / A-03</span></td>
+                <td><strong>Edge WAF + API Gateway</strong><br><small style="color:var(--text-soft)">TLS 1.3 ingress &amp; OPA JWT policy gate</small></td>
+                <td>TB-0 → TB-1</td>
+                <td>Auth Assertions &amp; API Payloads</td>
+                <td><span class="code-id">ABB-SEC-01</span> · <span class="code-id">PR.AA-04</span></td>
+                <td><span class="badge badge-critical">Critical</span></td>
+                <td>Edge / SRE</td>
+              </tr>
+              <tr data-level="critical">
+                <td><span class="code-id">DF-5 / A-06</span></td>
+                <td><strong>PostgreSQL Billing DB</strong><br><small style="color:var(--text-soft)">48k customer records, invoice ledger</small></td>
+                <td>TB-2 → TB-3 (mTLS)</td>
+                <td>Confidential PII + Financial Ledger</td>
+                <td><span class="code-id">PR.DS-01</span> · <span class="code-id">SC-8</span></td>
+                <td><span class="badge badge-critical">Critical</span></td>
+                <td>Data Infra</td>
+              </tr>
+              <tr data-level="critical">
+                <td><span class="code-id">DF-5 / A-07</span></td>
+                <td><strong>KMS &amp; WORM Audit Sink</strong><br><small style="color:var(--text-soft)">CMK encryption keys &amp; SIEM archive</small></td>
+                <td>TB-2 → TB-3</td>
+                <td>Restricted Keys &amp; Audit Evidence</td>
+                <td><span class="code-id">AU-2</span> · <span class="code-id">AU-9</span></td>
+                <td><span class="badge badge-critical">Critical</span></td>
+                <td>Cloud SecOps</td>
+              </tr>
+              <tr data-level="high">
+                <td><span class="code-id">DF-3 / A-04</span></td>
+                <td><strong>Billing API &amp; Async Worker</strong><br><small style="color:var(--text-soft)">Subscription mutations &amp; PDF rendering</small></td>
+                <td>TB-1 → TB-2</td>
+                <td>Customer PII, Stripe Tokens</td>
+                <td><span class="code-id">AC-6</span> · <span class="code-id">ABB-SEC-02</span></td>
+                <td><span class="badge badge-high">High</span></td>
+                <td>Billing Platform</td>
+              </tr>
+              <tr data-level="high">
+                <td><span class="code-id">DF-6 / A-09</span></td>
+                <td><strong>Stripe Webhook Endpoint</strong><br><small style="color:var(--text-soft)">Payment confirmation callbacks</small></td>
+                <td>TB-4 → TB-1 → TB-2</td>
+                <td>Security-Impacting Payment State</td>
+                <td><span class="code-id">SC-8</span> · <span class="code-id">PR.DS-02</span></td>
+                <td><span class="badge badge-high">High</span></td>
+                <td>Payments Squad</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STEP 2: 15-MINUTE THREAT-INFORMED WORKSHOP                -->
+    <!-- ========================================================= -->
+    <section id="step2" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Step 2 · MITRE ATT&amp;CK + STRIDE · TOGAF Phase E Gap Analysis · NIST ID.RA-03..05</div>
+          <h2>15-Minute Threat Exercise: Top 3 Risks &amp; Candidate Mitigations</h2>
+          <p class="section-desc">Time-boxed collaborative exercise with Backend Lead, SRE, Product Manager, and Security Architect—anchoring engineering intuition to MITRE ATT&amp;CK techniques.</p>
+        </div>
+        <span class="badge badge-critical">Top 3 Prioritized Risks</span>
+      </div>
+
+      <div class="section-body">
+        <div class="workshop-bar">
+          <div class="agenda-steps">
+            <div class="agenda-chip"><strong>00–03 min:</strong> Walk trust boundaries (<span style="color:#bfdbfe">TB-0 → TB-4</span>)</div>
+            <div class="agenda-chip"><strong>03–10 min:</strong> Surface adversary paths (STRIDE + ATT&amp;CK)</div>
+            <div class="agenda-chip"><strong>10–15 min:</strong> Score inherent risk &amp; select 1 incremental control</div>
+          </div>
+          <div class="timer-box">
+            <span style="font-size:12px; color:#cbd5e1;">Exercise Timer:</span>
+            <span class="timer-readout" id="timerDisplay">15:00</span>
+            <button class="btn btn-dark" id="timerToggle" type="button">Start</button>
+            <button class="btn btn-dark" id="timerReset" type="button">Reset</button>
+          </div>
+        </div>
+
+        <div class="risk-grid">
+          <!-- RISK-01 -->
+          <article class="risk-card p1">
+            <div class="risk-top">
+              <span class="code-id">RISK-01</span>
+              <span class="badge badge-critical">Priority #1 · Cycle 1 Target</span>
+            </div>
+            <h3>Admin Account Takeover on <span class="code-id">/admin/*</span></h3>
+            <div class="tag-row">
+              <span class="badge badge-critical">T1566 Phishing</span>
+              <span class="badge badge-critical">T1110.004 Stuffing</span>
+              <span class="badge badge-critical">T1078 Valid Accounts</span>
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Threat Scenario (STRIDE: Spoofing / EoP · DF-2/DF-4)</strong>
+              Phished or stuffed workforce credentials authenticate to <span class="code-id">/admin/*</span> without phishing-resistant MFA, enabling unauthorized refunds and bulk export of 48k customer PII records.
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Mitigation Options (ATT&amp;CK M1032 / M1026)</strong>
+              1. <strong>Enforce FIDO2 MFA + 15m freshness at Edge API GW (<span class="code-id">CTRL-01</span> — Selected).</strong><br>
+              2. Restrict admin ingress to Zero-Trust/VPN overlay.<br>
+              3. Dual-approval workflow for refunds &gt; $500.
+            </div>
+            <div class="score-bar">
+              <span>L: <strong>4/5</strong> × I: <strong>5/5</strong></span>
+              <span class="badge badge-critical">Inherent: 20/25</span>
+            </div>
+          </article>
+
+          <!-- RISK-02 -->
+          <article class="risk-card p2">
+            <div class="risk-top">
+              <span class="code-id">RISK-02</span>
+              <span class="badge badge-high">Priority #2 · Cycle 2</span>
+            </div>
+            <h3>Over-Privileged IAM Role on Billing Worker</h3>
+            <div class="tag-row">
+              <span class="badge badge-high">T1552.005 IMDS</span>
+              <span class="badge badge-high">T1078.004 Cloud Accts</span>
+              <span class="badge badge-high">T1530 Cloud Storage</span>
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Threat Scenario (STRIDE: EoP / Info Disclosure · DF-5)</strong>
+              An SSRF or library flaw in PDF invoice generation accesses instance credentials carrying wildcard <span class="code-id">s3:*</span> and <span class="code-id">kms:Decrypt</span> across unrelated cloud buckets.
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Mitigation Options (ATT&amp;CK M1026 / M1018 / M1030)</strong>
+              1. Scope IAM policy via AWS IAM Access Analyzer (<span class="code-id">AC-6</span>).<br>
+              2. Require IMDSv2 (hop limit = 1) &amp; single-ARN KMS grants.<br>
+              3. CI Terraform policy failing any <span class="code-id">Resource: "*"</span>.
+            </div>
+            <div class="score-bar">
+              <span>L: <strong>3/5</strong> × I: <strong>5/5</strong></span>
+              <span class="badge badge-high">Inherent: 15/25</span>
+            </div>
+          </article>
+
+          <!-- RISK-03 -->
+          <article class="risk-card p3">
+            <div class="risk-top">
+              <span class="code-id">RISK-03</span>
+              <span class="badge badge-neutral">Priority #3 · Cycle 3</span>
+            </div>
+            <h3>Payment Webhook Replay &amp; Forgery</h3>
+            <div class="tag-row">
+              <span class="badge badge-indigo">T1190 Public App</span>
+              <span class="badge badge-indigo">T1565 Data Manip.</span>
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Threat Scenario (STRIDE: Tampering / Repudiation · DF-6)</strong>
+              Missing strict HMAC timestamp enforcement or event-ID deduplication lets replayed or forged webhook requests corrupt subscription state or issue duplicate credits.
+            </div>
+            <div class="risk-block">
+              <strong class="lbl">Mitigation Options (NIST SC-8 / Input Integrity)</strong>
+              1. Enforce Stripe HMAC-SHA256 verification with 5-min tolerance.<br>
+              2. Persist processed <span class="code-id">event_id</span> in idempotency table.<br>
+              3. Automate negative contract tests for tampered/stale payloads.
+            </div>
+            <div class="score-bar">
+              <span>L: <strong>3/5</strong> × I: <strong>4/5</strong></span>
+              <span class="badge badge-high">Inherent: 12/25</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STEP 3: INCREMENTAL, AUTOMATABLE CONTROL                  -->
+    <!-- ========================================================= -->
+    <section id="step3" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Step 3 · TOGAF SBB Realization · SABSA Physical–Component · NIST IA-2(1)/(6) · SP 800-63B AAL3</div>
+          <h2>Incremental, Automatable Control: Phishing-Resistant MFA Gate (<span class="code-id">CTRL-01</span>)</h2>
+          <p class="section-desc">Enforced at the Edge API Gateway (<span class="code-id">A-03</span>) without rewriting core billing logic—codified via OPA Rego, Terraform route enforcement, and a blocking CI negative E2E security test.</p>
+        </div>
+        <span class="badge badge-ok">CTRL-01 · 100% Automatable</span>
+      </div>
+
+      <div class="section-body">
+        <div class="control-grid">
+          <div>
+            <h3 style="margin:0 0 8px; font-size:15.5px;">Architectural Rationale (Standards-Verified)</h3>
+            <p style="margin:0 0 10px; color:var(--text-muted); font-size:13.3px;">
+              Rather than launching a multi-quarter IAM rebuild, <span class="code-id">CTRL-01</span> realizes
+              <span class="code-id">ABB-SEC-01</span> directly at the Edge API Gateway Policy Enforcement Point.
+              Every request to <span class="code-id">/admin/*</span> must carry an Okta-signed OIDC JWT asserting:
+            </p>
+            <ul style="margin:0 0 12px; padding-left:18px; font-size:13px; color:var(--text);">
+              <li><strong>RFC 8176 <span class="code-id">amr</span> claims:</strong> both <span class="code-id">hwk</span> (proof-of-possession of a hardware-secured key) and <span class="code-id">mfa</span> (multi-factor authentication).</li>
+              <li><strong>NIST SP 800-63B AAL3 alignment:</strong> FIPS-validated FIDO2 hardware authenticators (non-exportable private keys + user intent). Enforcing <span class="code-id">auth_time ≤ 900s</span> (15 min) at the stateless gateway satisfies and tightens AAL3's 12-hour reauth ceiling and 15-minute inactivity threshold without brittle session state.</li>
+              <li><strong>Defense-in-Depth:</strong> Admin service (<span class="code-id">A-05</span>) still validates tenant/RBAC claims; CI blocks any route change removing the custom authorizer.</li>
+            </ul>
+
+            <div class="delta-cards">
+              <div class="delta-card">
+                <div class="label">Risk Score Delta</div>
+                <div class="val" style="color:var(--ok);">20 → 6</div>
+                <div class="sub">Critical → Low-Med (-70%)</div>
+              </div>
+              <div class="delta-card">
+                <div class="label">Incremental Effort</div>
+                <div class="val" style="color:var(--navy);">3 Days</div>
+                <div class="sub">1 Sprint · $0 new license</div>
+              </div>
+              <div class="delta-card">
+                <div class="label">Regression Guard</div>
+                <div class="val" style="color:var(--accent);">CI Gate</div>
+                <div class="sub">OPA + Pytest + Terraform</div>
+              </div>
+            </div>
+
+            <div class="risk-block">
+              <strong class="lbl">Transition Architecture &amp; Safe Rollback (TOGAF Phase F)</strong>
+              1. Deploy OPA policy in <em>shadow/audit-only</em> mode for 48h to catch legacy automation callers.<br>
+              2. Enroll 14 ops staff on FIPS-validated FIDO2 keys (primary + backup key per admin).<br>
+              3. Flip <span class="code-id">enforce_admin_mfa = true</span> via GitOps PR; sealed hardware break-glass account triggers &lt;60s PagerDuty + WORM SIEM alert.
+            </div>
+          </div>
+
+          <!-- Policy-as-Code & Automated E2E Test Tabs -->
+          <div class="code-panel">
+            <div class="code-tabs">
+              <div class="code-tab-group">
+                <button class="code-tab active" data-tab="opa" type="button">OPA Rego Policy</button>
+                <button class="code-tab" data-tab="e2e" type="button">CI E2E Security Gate</button>
+                <button class="code-tab" data-tab="tf" type="button">Terraform + Guardrail</button>
+              </div>
+              <button class="btn btn-dark" id="copyCodeBtn" type="button" style="padding:4px 9px; font-size:11.2px;">Copy</button>
+            </div>
+
+            <div class="code-pane active" data-pane="opa">
+<pre>package novapay.gateway.admin_authz
+
+default allow := false
+
+# SBB-SEC-01 | NIST IA-2(1), IA-2(6), SP 800-63B AAL3 | RFC 8176 amr
+# Enforces hardware-backed MFA &amp; 15-min auth freshness on all /admin/* paths
+allow if {
+  startswith(input.request.path, "/admin/")
+  jwt := verify_okta_rs256_jwt(input.request.headers["authorization"])
+  jwt.claims.aud == "https://api.novapay.internal/admin"
+  "billing-admins" in jwt.claims.groups
+  "hwk" in jwt.claims.amr      # RFC 8176: Proof-of-possession of hardware key
+  "mfa" in jwt.claims.amr      # RFC 8176: Multi-factor authentication
+  auth_age := (time.now_ns() / 1000000000) - jwt.claims.auth_time
+  auth_age &gt;= 0
+  auth_age &lt;= 900              # Strict 15-min freshness bounds T1550.004 window
+}</pre>
+            </div>
+
+            <div class="code-pane" data-pane="e2e">
+<pre># tests/security/test_admin_mfa_enforcement.py
+# Automated TOGAF Phase G / NIST CA-7 regression gate (runs on every PR &amp; nightly)
+import pytest, requests
+
+@pytest.mark.security_gate
+def test_admin_rejects_password_only_jwt(base_url, password_only_admin_jwt):
+    """MUST reject valid admin JWT lacking RFC 8176 hardware-key MFA claim."""
+    resp = requests.get(
+        f"{base_url}/admin/v1/customers/export",
+        headers={"Authorization": f"Bearer {password_only_admin_jwt}"},
+        timeout=5,
+    )
+    assert resp.status_code == 403
+    assert resp.json()["error"] == "aal3_hardware_mfa_required"
+
+@pytest.mark.security_gate
+def test_admin_rejects_stale_mfa_jwt(base_url, stale_20m_fido2_jwt):
+    """MUST enforce 900s auth_time freshness bound for privileged routes."""
+    resp = requests.get(
+        f"{base_url}/admin/v1/health",
+        headers={"Authorization": f"Bearer {stale_20m_fido2_jwt}"},
+        timeout=5,
+    )
+    assert resp.status_code == 403
+
+@pytest.mark.security_gate
+def test_admin_allows_fresh_fido2_jwt(base_url, fresh_fido2_admin_jwt):
+    resp = requests.get(
+        f"{base_url}/admin/v1/health",
+        headers={"Authorization": f"Bearer {fresh_fido2_admin_jwt}"},
+        timeout=5,
+    )
+    assert resp.status_code == 200</pre>
+            </div>
+
+            <div class="code-pane" data-pane="tf">
+<pre># infra/gateway/admin_route.tf
+resource "aws_apigatewayv2_route" "admin_proxy" {
+  api_id             = aws_apigatewayv2_api.novapay.id
+  route_key          = "ANY /admin/{proxy+}"
+  authorization_type = "CUSTOM"
+  authorizer_id      = aws_apigatewayv2_authorizer.opa_aal3_gate.id
+  target             = "integrations/${aws_apigatewayv2_integration.admin_svc.id}"
+}
+
+# policy/conftest/apigw_guardrail.rego (CI plan-time governance — NIST CM-3)
+# deny[msg] {
+#   r := input.resource_changes[_]
+#   r.type == "aws_apigatewayv2_route"
+#   startswith(r.change.after.route_key, "ANY /admin/")
+#   r.change.after.authorization_type != "CUSTOM"
+#   msg := "ADR-SEC-014 violation: /admin/* routes MUST attach OPA AAL3 authorizer"
+# }</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STEP 4: DUAL ONE-PAGE ARCHITECTURE SUMMARIES              -->
+    <!-- ========================================================= -->
+    <section id="step4" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Step 4 · Executive &amp; Engineering Alignment · NIST GV.RM-01/02 · ID.RA-06</div>
+          <h2>Tailored One-Page Architecture Summaries</h2>
+          <p class="section-desc">Each one-pager presents the same four pillars—<strong>Problem</strong>, <strong>Proposed Control</strong>, <strong>Residual Risk</strong>, and <strong>Next Steps</strong>—calibrated to engineering execution versus executive governance.</p>
+        </div>
+        <div class="pill-group print-hide" style="align-items:center;">
+          <button class="pill-btn active" data-view="both" type="button">Side-by-Side</button>
+          <button class="pill-btn" data-view="eng" type="button">Engineer One-Pager</button>
+          <button class="pill-btn" data-view="exec" type="button">Executive One-Pager</button>
+          <button class="btn btn-primary" id="printOnePagerBtn" type="button">Print One-Pager</button>
+        </div>
+      </div>
+
+      <div class="section-body">
+        <div class="onepager-stage side-by-side" id="onepagerStage">
+
+          <!-- ENGINEER ONE-PAGER -->
+          <article class="onepager eng" id="opEng">
+            <div class="onepager-head">
+              <div>
+                <div style="font-size:10.8px; text-transform:uppercase; letter-spacing:0.06em; color:#93c5fd; font-weight:700;">Engineering One-Pager · Architecture Specification</div>
+                <h3>NovaPay <span style="font-family:var(--mono); font-size:14.5px;">/admin/*</span> Phishing-Resistant MFA Gate</h3>
+                <div class="sub">Author: Cristian Vizcaino · Audience: Backend, SRE, AppSec · Ref: ADR-SEC-014 · SBB-SEC-01</div>
+              </div>
+              <span class="badge" style="background:rgba(255,255,255,0.12); color:#fff; border-color:rgba(255,255,255,0.22);">1-Page Spec</span>
+            </div>
+            <div class="onepager-body">
+              <div class="op-block">
+                <h4>1. The Problem</h4>
+                <p>
+                  <span class="code-id">/admin/*</span> endpoints (refunds, credits, 48k PII exports) accept password-only Okta sessions with a 12-hour cookie TTL and no gateway MFA claim check. Across <span class="code-id">TB-0 → TB-2</span>, this exposes <span class="code-id">T1566</span> (Phishing), <span class="code-id">T1110.004</span> (Credential Stuffing), and <span class="code-id">T1078</span> (Valid Accounts).
+                </p>
+              </div>
+              <div class="op-block">
+                <h4>2. Proposed Control (<span class="code-id">CTRL-01</span>)</h4>
+                <ul>
+                  <li>Deploy OPA authorizer on API Gateway (<span class="code-id">A-03</span>) verifying RS256 Okta JWT with RFC 8176 <span class="code-id">amr: ["hwk","mfa"]</span> (NIST SP 800-63B AAL3 FIPS FIDO2 keys).</li>
+                  <li>Enforce <span class="code-id">auth_time ≤ 900s</span> (15 min) &amp; <span class="code-id">billing-admins</span> group claim.</li>
+                  <li>Gate deploys via <span class="code-id">pytest</span> negative E2E tests + Conftest Terraform check (<span class="code-id">CM-3</span>).</li>
+                </ul>
+              </div>
+              <div class="op-block">
+                <h4>3. Residual Risk</h4>
+                <ul>
+                  <li><strong><span class="code-id">T1550.004</span> (Session Hijacking):</strong> Active token theft from a compromised admin workstation remains possible within the 15-min window (bounded by TTL + EDR; device-bound tokens evaluated later).</li>
+                  <li><strong>IdP / Break-Glass Abuse:</strong> Hardware-sealed break-glass login triggers &lt;60s SIEM/PagerDuty alert (<span class="code-id">AU-9</span>).</li>
+                </ul>
+              </div>
+              <div class="op-block">
+                <h4>4. Next Steps</h4>
+                <ul>
+                  <li><strong>Day 1:</strong> Ship OPA authorizer in shadow/audit mode; monitor 48h logs for service callers.</li>
+                  <li><strong>Day 2:</strong> Enroll 14 ops staff on primary + backup FIPS FIDO2 keys; migrate legacy finance script to scoped OAuth2 client.</li>
+                  <li><strong>Day 3:</strong> Flip enforcement ON; enable nightly E2E gate; kick off Cycle 2 (<span class="code-id">RISK-02</span> / <span class="code-id">ADR-SEC-015</span> IAM least privilege).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="onepager-foot">
+              <span>NIST: IA-2(1), IA-2(6), AC-12, CA-7</span>
+              <span>ATT&amp;CK: M1032, M1026</span>
+              <span>TOGAF: Phase G Contract</span>
+            </div>
+          </article>
+
+          <!-- EXECUTIVE ONE-PAGER -->
+          <article class="onepager exec" id="opExec">
+            <div class="onepager-head">
+              <div>
+                <div style="font-size:10.8px; text-transform:uppercase; letter-spacing:0.06em; color:#bfdbfe; font-weight:700;">Executive One-Pager · Board &amp; CISO Decision Brief</div>
+                <h3>Eliminating Admin Account Takeover Risk in NovaPay Billing</h3>
+                <div class="sub">Author: Cristian Vizcaino · Audience: CISO, VP Engineering, Finance Leadership · SABSA Contextual Brief</div>
+              </div>
+              <span class="badge" style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.28);">Decision Brief</span>
+            </div>
+            <div class="onepager-body">
+              <div class="op-block">
+                <h4>1. The Problem</h4>
+                <p>
+                  Our internal billing admin portal—with direct authority to issue financial refunds and export <strong>48,000 customer records</strong>—relies on passwords alone. A single phished support password could trigger fraudulent payouts, regulatory breach notification, and a <strong>SOC 2 CC6.1 / PCI DSS v4.0.1 Req 8.4.3</strong> audit deficiency.
+                </p>
+              </div>
+              <div class="op-block">
+                <h4>2. Proposed Control</h4>
+                <ul>
+                  <li>Mandate phishing-resistant hardware MFA (NIST AAL3) for all 14 billing admins using our <strong>existing Okta investment ($0 new SaaS spend)</strong>.</li>
+                  <li>Enforce automatically at the network edge with continuous CI testing so the control cannot silently regress across releases.</li>
+                  <li><strong>Delivery:</strong> 3 engineering days, zero customer downtime, shadow-tested before cutover.</li>
+                </ul>
+              </div>
+              <div class="op-block">
+                <h4>3. Residual Risk</h4>
+                <ul>
+                  <li>Reduces takeover risk score by <strong>70%</strong> (Critical 20/25 → Low-Med 6/25), aligning with executive risk tolerance (<span class="code-id">GV.RM-02</span>).</li>
+                  <li>Residual exposure is bounded to an already-compromised corporate laptop during an active 15-minute window or audited emergency break-glass access—both covered by real-time SOC alerting.</li>
+                </ul>
+              </div>
+              <div class="op-block">
+                <h4>4. Next Steps</h4>
+                <ul>
+                  <li><strong>Decision Ask:</strong> Approve mandatory hardware-key enrollment deadline for 14 finance/support admins.</li>
+                  <li><strong>Week 1:</strong> Complete shadow testing, activate enforcement, and archive automated test logs as continuous SOC 2 CC6.1 evidence.</li>
+                  <li><strong>30-Day Roadmap:</strong> Repeat this incremental cycle for Risk #2 (least-privilege cloud worker permissions — <span class="code-id">ADR-SEC-015</span>).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="onepager-foot">
+              <span>Compliance: SOC 2 CC6.1 · PCI DSS v4.0.1 Req 8.4.3</span>
+              <span>Incremental Software Cost: $0</span>
+              <span>Governance: Approved</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STEP 5: TRACK DECISIONS, VERIFY OUTCOMES & ITERATE        -->
+    <!-- ========================================================= -->
+    <section id="step5" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Step 5 · TOGAF Phases G–H · SABSA Service Management · NIST DE.CM / GV.OV / CA-7</div>
+          <h2>Decision Tracking, Effectiveness Verification &amp; Iteration Loop</h2>
+          <p class="section-desc">Executive accountability closes the loop: track Architecture Decision Records, verify live control effectiveness against measurable KPIs, and drive the next risk-reduction cycle.</p>
+        </div>
+        <span class="badge badge-ok">Illustrative 30-Day Verification View</span>
+      </div>
+
+      <div class="section-body">
+        <div class="kpi-row">
+          <div class="kpi-card">
+            <div class="kpi-label">AAL3 Admin Coverage</div>
+            <div class="kpi-value">100%</div>
+            <div class="kpi-note">All <span class="code-id">/admin/*</span> requests verified with <span class="code-id">hwk+mfa</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">CI Regression Gates</div>
+            <div class="kpi-value">100% Pass</div>
+            <div class="kpi-note">0 bypasses across PR &amp; nightly runs (<span class="code-id">CA-7</span>)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Shadow-Mode Findings</div>
+            <div class="kpi-value neutral">3 Caught</div>
+            <div class="kpi-note">Legacy scripts migrated before zero-downtime cutover</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Admin UX Overhead</div>
+            <div class="kpi-value neutral">+1.8s</div>
+            <div class="kpi-note">Hardware key tap · within &lt;3s BAP friction target</div>
+          </div>
+        </div>
+
+        <h3 style="margin:0 0 10px; font-size:15px;">Architecture Decision Record (ADR) &amp; Outcome Ledger (<span class="code-id">TOGAF Architecture Repository</span>)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ADR ID</th>
+                <th>Architectural Decision</th>
+                <th>Linked Risk &amp; ATT&amp;CK</th>
+                <th>NIST Controls</th>
+                <th>Status</th>
+                <th>Verification &amp; Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="code-id">ADR-SEC-014</span></td>
+                <td>Enforce FIPS FIDO2 MFA (<span class="code-id">amr=hwk,mfa</span>) &amp; 900s <span class="code-id">auth_time</span> at API GW for <span class="code-id">/admin/*</span></td>
+                <td><span class="code-id">RISK-01</span><br><small style="color:var(--text-soft)">T1566, T1110.004, T1078</small></td>
+                <td><span class="code-id">IA-2(1)</span> <span class="code-id">IA-2(6)</span> <span class="code-id">AC-12</span></td>
+                <td><span class="badge badge-ok">Verified</span></td>
+                <td>SIEM query <span class="code-id">gw_mfa_compliance</span> + CI E2E test suite; zero downtime after 48h shadow rollout.</td>
+              </tr>
+              <tr>
+                <td><span class="code-id">ADR-SEC-015</span></td>
+                <td>Scope Billing Worker IAM role via IAM Access Analyzer + IMDSv2 (hop=1) + single KMS key ARN</td>
+                <td><span class="code-id">RISK-02</span><br><small style="color:var(--text-soft)">T1552.005, T1078.004, T1530</small></td>
+                <td><span class="code-id">AC-6</span> <span class="code-id">PR.AA-05</span></td>
+                <td><span class="badge badge-high">Cycle 2 Active</span></td>
+                <td>Conftest CI rule rejecting wildcard resources in progress; scheduled for 2-week sprint rollout.</td>
+              </tr>
+              <tr>
+                <td><span class="code-id">ADR-SEC-016</span></td>
+                <td>Enforce Stripe HMAC-SHA256 5-min replay window &amp; persistent <span class="code-id">event_id</span> deduplication</td>
+                <td><span class="code-id">RISK-03</span><br><small style="color:var(--text-soft)">T1190, T1565</small></td>
+                <td><span class="code-id">SC-8</span> <span class="code-id">PR.DS-02</span></td>
+                <td><span class="badge badge-neutral">Cycle 3 Queued</span></td>
+                <td>Negative contract tests drafted; sequenced after Cycle 2 least-privilege deployment.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="verify-grid">
+          <div class="checklist-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+              <h4 style="margin:0;">Post-Implementation Verification Gate (<span class="code-id">TOGAF Phase G / CA-7</span>)</h4>
+              <span id="verifyPct" class="badge badge-ok">100%</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="verifyBar"></div></div>
+
+            <label class="check-item done">
+              <input type="checkbox" class="vcheck" data-key="v1" checked />
+              <span><strong>Negative E2E Gate Verified:</strong> valid admin JWT without <span class="code-id">hwk</span> or with <span class="code-id">auth_time &gt; 900s</span> returns HTTP 403.</span>
+            </label>
+            <label class="check-item done">
+              <input type="checkbox" class="vcheck" data-key="v2" checked />
+              <span><strong>Break-Glass Detection Tested (<span class="code-id">AU-9</span>):</strong> simulated emergency login paged SOC on-call in &lt;60s and wrote WORM log.</span>
+            </label>
+            <label class="check-item done">
+              <input type="checkbox" class="vcheck" data-key="v3" checked />
+              <span><strong>IaC Guardrail Active (<span class="code-id">CM-3</span>):</strong> test PR stripping API GW custom authorizer was automatically rejected in CI.</span>
+            </label>
+            <label class="check-item done">
+              <input type="checkbox" class="vcheck" data-key="v4" checked />
+              <span><strong>Executive &amp; Audit Sign-Off (<span class="code-id">GV.OV-01</span>):</strong> residual risk accepted and CI/SIEM artifacts archived for SOC 2 CC6.1.</span>
+            </label>
+          </div>
+
+          <div class="iterate-card">
+            <h4>Continuous Improvement &amp; Iteration Log (<span class="code-id">TOGAF Phase H</span>)</h4>
+            <p style="margin:0 0 8px; font-size:12.6px; color:var(--text-muted);">
+              Log post-rollout findings or Cycle 2 architectural refinements (stored locally in your browser):
+            </p>
+            <form class="log-form" id="iterForm">
+              <input type="text" id="iterInput" placeholder="Add verification finding or next-cycle action..." required />
+              <button class="btn btn-primary" type="submit">Add Note</button>
+            </form>
+            <ul class="iter-list" id="iterList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- APPENDIX: VERIFIED STANDARDS & REFERENCE LEDGER           -->
+    <!-- ========================================================= -->
+    <section id="appendix" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Appendix · Accuracy &amp; Authoritative Reference Ledger</div>
+          <h2>Standards &amp; Specifications Cited in This Architecture</h2>
+          <p class="section-desc">Every framework edition, technique identifier, RFC value, and control title referenced in this portfolio artifact is cataloged below for independent peer review.</p>
+        </div>
+        <span class="badge badge-teal">Peer-Review Ready</span>
+      </div>
+      <div class="section-body">
+        <div class="ref-grid">
+          <div class="ref-card">
+            <h4>Enterprise &amp; Security Architecture Frameworks</h4>
+            <ul>
+              <li><strong>SABSA (Sherwood Applied Business Security Architecture):</strong> 6-Layer Matrix (Contextual, Conceptual, Logical, Physical, Component, Service Management) × 6 Columns (Assets, Motivation, Process, People, Location, Time) &amp; Business Attributes Profile (BAP).</li>
+              <li><strong>The Open Group — TOGAF Standard, 10th Edition:</strong> Architecture Development Method (ADM Preliminary &amp; Phases A–H), Architecture Building Blocks (ABBs), Solution Building Blocks (SBBs), Transition Architectures, and Architecture Governance.</li>
+            </ul>
+          </div>
+          <div class="ref-card">
+            <h4>Threat Modeling &amp; Identity Protocols</h4>
+            <ul>
+              <li><strong>MITRE ATT&amp;CK Enterprise:</strong> Techniques <span class="code-id">T1078</span>, <span class="code-id">T1078.004</span>, <span class="code-id">T1110.004</span>, <span class="code-id">T1190</span>, <span class="code-id">T1530</span>, <span class="code-id">T1550.004</span>, <span class="code-id">T1552.005</span>, <span class="code-id">T1565</span>, <span class="code-id">T1566</span>; Mitigations <span class="code-id">M1018</span>, <span class="code-id">M1026</span>, <span class="code-id">M1030</span>, <span class="code-id">M1032</span>.</li>
+              <li><strong>IETF RFC 8176:</strong> Authentication Method Reference (<span class="code-id">amr</span>) Values — <span class="code-id">hwk</span> (proof-of-possession of hardware-secured key) &amp; <span class="code-id">mfa</span> (multiple-factor authentication).</li>
+            </ul>
+          </div>
+          <div class="ref-card">
+            <h4>NIST Cybersecurity &amp; Identity Standards</h4>
+            <ul>
+              <li><strong>NIST CSF 2.0 (2024):</strong> <span class="code-id">GV.RM-01/02/06</span>, <span class="code-id">GV.OV-01/03</span>, <span class="code-id">ID.AM-02/03/05</span>, <span class="code-id">ID.RA-03/04/05/06</span>, <span class="code-id">PR.AA-01/03/04/05</span>, <span class="code-id">PR.DS-01/02</span>, <span class="code-id">DE.CM-01/03</span>.</li>
+              <li><strong>NIST SP 800-53 Rev. 5:</strong> <span class="code-id">IA-2(1)</span>, <span class="code-id">IA-2(6)</span>, <span class="code-id">AC-6</span>, <span class="code-id">AC-6(1)</span>, <span class="code-id">AC-12</span>, <span class="code-id">AU-2</span>, <span class="code-id">AU-9</span>, <span class="code-id">SC-8</span>, <span class="code-id">CM-3</span>, <span class="code-id">CA-7</span>.</li>
+              <li><strong>NIST SP 800-63B:</strong> Authenticator Assurance Level 3 (AAL3) — phishing-resistant hardware cryptographic authenticators, 12-hr max &amp; 15-min inactivity reauthentication.</li>
+            </ul>
+          </div>
+          <div class="ref-card">
+            <h4>Compliance &amp; Assurance Crosswalk</h4>
+            <ul>
+              <li><strong>AICPA SOC 2 Trust Services Criteria CC6.1:</strong> Logical access security software, infrastructure, and architectures over protected information assets.</li>
+              <li><strong>PCI DSS v4.0.1 Requirement 8.4.3:</strong> MFA for all remote network access originating outside the entity's network that could access or impact the CDE (applied here to connected-to/security-impacting billing administration).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Cristian Vizcaino · VP of Cybersecurity Architecture job sample · Standalone Reference Case Study (Self-Contained HTML · Zero External Dependencies)
+    </footer>
+  </main>
+
+  <script>
+    // ---------------------------------------------------------
+    // 1. Framework Tabs (SABSA / TOGAF / NIST / ATT&CK)
+    // ---------------------------------------------------------
+    const fwTabs = document.querySelectorAll(".fw-tab");
+    const fwPanes = document.querySelectorAll(".fw-pane");
+    fwTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        fwTabs.forEach(t => t.classList.remove("active"));
+        fwPanes.forEach(p => p.classList.remove("active"));
+        tab.classList.add("active");
+        document.querySelector(`.fw-pane[data-fw-pane="${tab.dataset.fw}"]`).classList.add("active");
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 2. Interactive SVG Node Security Inspector
+    // ---------------------------------------------------------
+    const ASSETS = {
+      "A-01": {
+        name: "Customer Client (Web / Mobile)",
+        desc: "External customer browsers and mobile clients managing subscriptions and viewing invoices over TLS 1.3.",
+        zone: "TB-0 (Untrusted Internet)",
+        crit: '<span class="badge badge-blue">Standard External</span>',
+        sabsa: "Contextual/Logical — External Customer Domain",
+        nist: "PR.AA-03 · PR.DS-02 · SC-8",
+        risk: "WAF rate-limiting & tenant-scoped authorization on DF-1",
+        auth: "TLS 1.3 · OAuth2 PKCE (Customer IdP)"
+      },
+      "A-02": {
+        name: "Ops / Support Admin",
+        desc: "14 internal finance and support personnel accessing /admin/* over the public internet to process refunds, credit overrides, and billing exports.",
+        zone: "TB-0 (Untrusted Internet)",
+        crit: '<span class="badge badge-critical">Tier-0 Critical</span>',
+        sabsa: "Contextual/Logical — Privileged Workforce Domain",
+        nist: "PR.AA-03 · IA-2(1) · IA-2(6) · SP 800-63B AAL3",
+        risk: "T1566 · T1110.004 · T1078 (RISK-01 — Mitigated by CTRL-01)",
+        auth: "OIDC + FIPS FIDO2 (RFC 8176 hwk, mfa) · ≤15m auth_time"
+      },
+      "A-03": {
+        name: "Edge WAF + API Gateway (PEP/PDP)",
+        desc: "Single ingress control point terminating TLS 1.3, enforcing WAF rules, and executing the OPA Rego authorizer before private VPC routing.",
+        zone: "TB-1 (Edge / DMZ)",
+        crit: '<span class="badge badge-critical">Critical Control Point</span>',
+        sabsa: "Logical/Physical — Edge Policy Enforcement Point",
+        nist: "PR.AA-03 · PR.AA-04 · IA-2(1) · AC-12 · CM-3",
+        risk: "Enforces M1032 & M1026 against RISK-01; fronts DF-6 for RISK-03",
+        auth: "TOGAF SBB-SEC-01 (AWS API GW v2 + OPA Custom Authorizer)"
+      },
+      "A-04": {
+        name: "Billing API & Async Worker",
+        desc: "Core microservice handling subscription mutations, Stripe API calls, and background PDF invoice rendering.",
+        zone: "TB-2 (Private App VPC)",
+        crit: '<span class="badge badge-high">High</span>',
+        sabsa: "Logical/Physical — Application Processing Tier",
+        nist: "PR.AA-05 · AC-6 · AC-6(1)",
+        risk: "T1552.005 · T1078.004 · T1530 (RISK-02 — Cycle 2 ADR-SEC-015)",
+        auth: "Workload IAM Role (scoping via IAM Access Analyzer + IMDSv2 hop=1)"
+      },
+      "A-05": {
+        name: "Admin Portal Service (/admin/*)",
+        desc: "High-privilege backend processing manual refunds, account adjustments, and customer billing exports.",
+        zone: "TB-2 (Private App VPC)",
+        crit: '<span class="badge badge-critical">Tier-0 Critical</span>',
+        sabsa: "Logical/Component — Privileged Admin Plane",
+        nist: "PR.AA-03 · PR.AA-05 · AC-6(1) · SOC 2 CC6.1",
+        risk: "Primary target of RISK-01; protected by CTRL-01 + app-layer RBAC",
+        auth: "Defense-in-depth: Gateway OPA AAL3 check + internal RBAC validation"
+      },
+      "A-06": {
+        name: "PostgreSQL Billing DB",
+        desc: "Primary relational store holding 48k customer PII records, subscription state, and financial ledger entries.",
+        zone: "TB-3 (Restricted Data Tier)",
+        crit: '<span class="badge badge-critical">Tier-0 Critical</span>',
+        sabsa: "Physical — Restricted Information Store",
+        nist: "PR.DS-01 · PR.DS-02 · SC-8",
+        risk: "Isolated in private data subnet; protected against T1530 lateral paths",
+        auth: "Private VPC subnet · mTLS + IAM DB Auth · AES-256 KMS CMK"
+      },
+      "A-07": {
+        name: "KMS & WORM Audit Log Sink",
+        desc: "Customer-managed encryption keys and immutable S3 Object Lock audit archive streaming privileged events to SIEM.",
+        zone: "TB-3 (Restricted Data Tier)",
+        crit: '<span class="badge badge-critical">Critical Evidence</span>',
+        sabsa: "Service Management — Operational Assurance & Evidence",
+        nist: "AU-2 · AU-9 · DE.CM-03 · CA-7",
+        risk: "Detects break-glass login or policy anomalies in <60s",
+        auth: "Resource-scoped KMS key policy + S3 Object Lock (Compliance Mode)"
+      },
+      "A-08": {
+        name: "Corporate IdP (Okta)",
+        desc: "Enterprise workforce identity provider issuing signed OIDC tokens carrying RFC 8176 hardware-key MFA assurance claims.",
+        zone: "TB-4 (External SaaS)",
+        crit: '<span class="badge badge-critical">Critical Dependency</span>',
+        sabsa: "Physical/Component — Identity Authority",
+        nist: "PR.AA-01 · PR.AA-04 · SP 800-63B AAL3",
+        risk: "Residual risk: IdP admin compromise mitigated via separate Tier-0 SIEM alerts",
+        auth: "OIDC RS256 JWKS signature verification at API Gateway"
+      },
+      "A-09": {
+        name: "Stripe Payment API",
+        desc: "PCI-DSS Level 1 processor handling card tokenization so raw PAN never enters NovaPay infrastructure.",
+        zone: "TB-4 (External SaaS)",
+        crit: '<span class="badge badge-high">High</span>',
+        sabsa: "Contextual/Physical — Third-Party Payment Domain",
+        nist: "SC-8 · PR.DS-02 · PCI DSS v4.0.1 Scope Isolation",
+        risk: "T1190 · T1565 (RISK-03 — Cycle 3 ADR-SEC-016 replay protection)",
+        auth: "Restricted API Keys + Webhook HMAC-SHA256 signature verification"
+      }
+    };
+
+    const nodes = document.querySelectorAll(".svg-node");
+    function selectAsset(id) {
+      const d = ASSETS[id];
+      if (!d) return;
+      nodes.forEach(n => n.classList.toggle("selected", n.dataset.asset === id));
+      document.getElementById("insId").textContent = id;
+      document.getElementById("insName").textContent = d.name;
+      document.getElementById("insDesc").textContent = d.desc;
+      document.getElementById("insZone").textContent = d.zone;
+      document.getElementById("insCrit").innerHTML = d.crit;
+      document.getElementById("insSabsa").textContent = d.sabsa;
+      document.getElementById("insNist").textContent = d.nist;
+      document.getElementById("insRisk").textContent = d.risk;
+      document.getElementById("insAuth").textContent = d.auth;
+    }
+    nodes.forEach(n => {
+      n.addEventListener("click", () => selectAsset(n.dataset.asset));
+      n.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          selectAsset(n.dataset.asset);
+        }
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 3. Asset Table Filter
+    // ---------------------------------------------------------
+    document.querySelectorAll("[data-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        document.querySelectorAll("#assetTable tbody tr").forEach(row => {
+          row.style.display = (f === "all" || row.dataset.level === f) ? "" : "none";
+        });
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 4. 15-Minute Threat Exercise Timer
+    // ---------------------------------------------------------
+    let remainingSec = 15 * 60;
+    let timerHandle = null;
+    const timerDisplay = document.getElementById("timerDisplay");
+    const timerToggle = document.getElementById("timerToggle");
+    const timerReset = document.getElementById("timerReset");
+
+    function renderTimer() {
+      const m = String(Math.floor(remainingSec / 60)).padStart(2, "0");
+      const s = String(remainingSec % 60).padStart(2, "0");
+      timerDisplay.textContent = `${m}:${s}`;
+    }
+    timerToggle.addEventListener("click", () => {
+      if (timerHandle) {
+        clearInterval(timerHandle);
+        timerHandle = null;
+        timerToggle.textContent = "Resume";
+      } else {
+        timerToggle.textContent = "Pause";
+        timerHandle = setInterval(() => {
+          if (remainingSec > 0) {
+            remainingSec--;
+            renderTimer();
+          } else {
+            clearInterval(timerHandle);
+            timerHandle = null;
+            timerToggle.textContent = "Done";
+          }
+        }, 1000);
+      }
+    });
+    timerReset.addEventListener("click", () => {
+      clearInterval(timerHandle);
+      timerHandle = null;
+      remainingSec = 15 * 60;
+      timerToggle.textContent = "Start";
+      renderTimer();
+    });
+
+    // ---------------------------------------------------------
+    // 5. Code Snippet Tabs & Copy
+    // ---------------------------------------------------------
+    const codeTabs = document.querySelectorAll(".code-tab");
+    const codePanes = document.querySelectorAll(".code-pane");
+    codeTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        codeTabs.forEach(t => t.classList.remove("active"));
+        codePanes.forEach(p => p.classList.remove("active"));
+        tab.classList.add("active");
+        document.querySelector(`.code-pane[data-pane="${tab.dataset.tab}"]`).classList.add("active");
+      });
+    });
+    document.getElementById("copyCodeBtn").addEventListener("click", async function () {
+      const activePre = document.querySelector(".code-pane.active pre");
+      try {
+        await navigator.clipboard.writeText(activePre.textContent);
+        this.textContent = "Copied!";
+        setTimeout(() => { this.textContent = "Copy"; }, 1400);
+      } catch {
+        this.textContent = "Select to Copy";
+        setTimeout(() => { this.textContent = "Copy"; }, 1400);
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 6. One-Pager Audience Switcher & Dual Print Modes
+    // ---------------------------------------------------------
+    const stage = document.getElementById("onepagerStage");
+    const opEng = document.getElementById("opEng");
+    const opExec = document.getElementById("opExec");
+    document.querySelectorAll("[data-view]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-view]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const v = btn.dataset.view;
+        if (v === "both") {
+          stage.classList.add("side-by-side");
+          opEng.classList.remove("hidden");
+          opExec.classList.remove("hidden");
+        } else if (v === "eng") {
+          stage.classList.remove("side-by-side");
+          opEng.classList.remove("hidden");
+          opExec.classList.add("hidden");
+        } else {
+          stage.classList.remove("side-by-side");
+          opEng.classList.add("hidden");
+          opExec.classList.remove("hidden");
+        }
+      });
+    });
+
+    document.getElementById("printOnePagerBtn").addEventListener("click", () => {
+      document.body.classList.add("print-onepager-only");
+      window.print();
+      setTimeout(() => document.body.classList.remove("print-onepager-only"), 500);
+    });
+    document.getElementById("printFullBtn").addEventListener("click", () => {
+      document.body.classList.remove("print-onepager-only");
+      window.print();
+    });
+
+    // ---------------------------------------------------------
+    // 7. Verification Checklist & Iteration Notes (localStorage)
+    // ---------------------------------------------------------
+    const checks = document.querySelectorAll(".vcheck");
+    function updateVerifyProgress() {
+      let done = 0;
+      const state = {};
+      checks.forEach(c => {
+        state[c.dataset.key] = c.checked;
+        c.closest(".check-item").classList.toggle("done", c.checked);
+        if (c.checked) done++;
+      });
+      const pct = Math.round((done / checks.length) * 100);
+      document.getElementById("verifyBar").style.width = pct + "%";
+      document.getElementById("verifyPct").textContent = pct + "%";
+      try { localStorage.setItem("novapay_vp_verify_checks", JSON.stringify(state)); } catch {}
+    }
+    try {
+      const saved = JSON.parse(localStorage.getItem("novapay_vp_verify_checks") || "null");
+      if (saved) checks.forEach(c => { if (c.dataset.key in saved) c.checked = saved[c.dataset.key]; });
+    } catch {}
+    checks.forEach(c => c.addEventListener("change", updateVerifyProgress));
+    updateVerifyProgress();
+
+    const DEFAULT_NOTES = [
+      { text: "Shadow mode surfaced 1 legacy finance reconciliation script calling /admin/export — migrated to scoped OAuth2 client before cutover.", date: "Cycle 1 · TOGAF Phase G Verification" },
+      { text: "Cycle 2 kickoff: Run IAM Access Analyzer baseline on Billing Worker (A-04) to implement ADR-SEC-015 (AC-6 / T1552.005 mitigation).", date: "Cycle 2 · TOGAF Phase H Trigger" }
+    ];
+    let notes = DEFAULT_NOTES;
+    try {
+      const savedNotes = JSON.parse(localStorage.getItem("novapay_vp_iter_notes") || "null");
+      if (Array.isArray(savedNotes) && savedNotes.length) notes = savedNotes;
+    } catch {}
+
+    const iterList = document.getElementById("iterList");
+    function renderNotes() {
+      iterList.innerHTML = "";
+      notes.forEach(n => {
+        const li = document.createElement("li");
+        const span = document.createElement("span");
+        span.textContent = n.text;
+        const sm = document.createElement("small");
+        sm.textContent = n.date;
+        li.appendChild(span);
+        li.appendChild(sm);
+        iterList.appendChild(li);
+      });
+    }
+    renderNotes();
+
+    document.getElementById("iterForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const input = document.getElementById("iterInput");
+      const val = input.value.trim();
+      if (!val) return;
+      notes.unshift({ text: val, date: "Logged · " + new Date().toLocaleDateString() });
+      try { localStorage.setItem("novapay_vp_iter_notes", JSON.stringify(notes)); } catch {}
+      input.value = "";
+      renderNotes();
+    });
+  </script>
+</body>
+</html>
